@@ -1,0 +1,142 @@
+{
+  "repo": "international-football-results-1872-present",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "results.parquet",
+      "rows": 50093,
+      "bytes": 365539,
+      "columns": [
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "home_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "away_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "home_score",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "away_score",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tournament",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "neutral",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "goalscorers.parquet",
+      "rows": 47914,
+      "bytes": 446620,
+      "columns": [
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "home_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "away_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "scorer",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "minute",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "own_goal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "penalty",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "shootouts.parquet",
+      "rows": 734,
+      "bytes": 12046,
+      "columns": [
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "home_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "away_team",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "winner",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "first_shooter",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "former_names.parquet",
+      "rows": 36,
+      "bytes": 1779,
+      "columns": [
+        {
+          "column": "current",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "former",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "start_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "end_date",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
